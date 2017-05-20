@@ -1,6 +1,7 @@
 ![alt text](https://www.magicsushi-ffb.de/image/data/pizza_banner.jpg "Pizza Banner")
-# Welcome to the Pizza-Power Wiki
-In this wiki we would like to present you the project and his functions and give you a general overview of all the possibilities.
-Have fun exploring our project!
+# Willkommen auf dem Pizza-Power Wiki
+In diesem Wiki wollen wir Ihnen das Projekt und seine verschiedenen Funktionen präsentieren und ihnen einen generellen Überblick seiner Möglichkeiten verschaffen.
+Viel Spass beim Erkunden unseres Projekts!
 
-PS: We are live! You can find us here: https://texmaex.herokuapp.com/
+PS: Wir sind live! Sie können uns hier finden: https://texmaex.herokuapp.com/
+
