@@ -18,7 +18,9 @@ Bevor die Mitarbeiter-Funktionen genutzt werden können, muss der Mitarbeiter si
 Solange man als Mitarbeiter eingeloggt ist, wird man die verschiedenen Tasks im Mitarbeiter-Hauptmenü bemerken. Beginnen wir nun, diese durchzugehen.
 
 ## Kundenverwaltung
-Wenn die Seite etwas heruntergescrollt wird, wird man das Eingabefenster für eine Registrierung für einen Kunde sehen, aber auch für einen Mitarbeiter. Nur Mitarbeiter können neue Mitarbeiter registrieren. Mit dem Drücken des 
+Wenn die Seite etwas heruntergescrollt wird, wird man das Eingabefenster für eine Registrierung für einen Kunde sehen, aber auch für einen Mitarbeiter. Nur Mitarbeiter können neue Mitarbeiter registrieren. Mit dem Drücken des rechten Schaltfläche können alle registrierten Kunden und Mitarbeiter eingesehen werden. In der Kundenübersicht werden alle relevanten Informationen zu jedem Kunden angezeigt, wie z.B. Vorname, Nachname, Straße und ob es ein aktiver Kunde ist. Auf der rechten Seite von jeder Datenzusammenfassung gibt es die Möglichkeit diese Daten zu ändern der zu löschen, wenn er bisher noch keine Bestellung getätigt hat. Es ist auch möglich einen Kunden nur zu deaktivieren.
+
+# Mitarbeiterverwaltung
 
 
 
